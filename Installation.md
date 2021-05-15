@@ -1,4 +1,4 @@
-git clone https://github.com/thedxrklord/schedule.git
+git clone https://github.com/thedxrklord/schedule.git<br>
 cd schedule
 composer install
 npm install && npm run production
