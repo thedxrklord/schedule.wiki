@@ -4,7 +4,5 @@
 4. npm install && npm run production
 5. copy .env.example .env
 6. php artisan key:generate
-
-// Now, you need to replace db connection in .env file. Also, replace ADMINISTRATOR_EMAIL in the same file. 
-After it is done run:
-7. php artisan migrate
+7. Replace db connection and ADMINISTRATOR_EMAIL in the .env file 
+8. php artisan migrate
